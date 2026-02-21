@@ -1,0 +1,103 @@
+{
+  "languageTag": "en-US",
+  "fileDescription": "Strings for MyCustomPlugin.",
+  "text": {
+    "plugins": {
+      "emi_indo_admobmediation": {
+        "name": "AdMobMediation",
+        "description": "Dynamic AdMob Mediation Manager for Android | iOS",
+        "help-url": "https://www.construct.net",
+        "properties": {
+          "applovin": {
+            "name": "applovin",
+            "desc": "properties desc"
+          },
+          "ENABLE-APPLOVIN": {
+            "name": "Enable Applovin",
+            "desc": "Include AppLovin Adapter"
+          },
+          "KEY-APPLOVIN": {
+            "name": "AppLovin SDK Key",
+            "desc": "Required if AppLovin is enabled"
+          },
+          "ANDROID-APPLOVIN": {
+            "name": "Android Adapter",
+            "desc": "properties desc"
+          },
+          "IOS-APPLOVIN": {
+            "name": "IOS Adapter",
+            "desc": "properties desc"
+          },
+          "facebook-meta": {
+            "name": "Facebook-meta",
+            "desc": "Meta Audience Network"
+          },
+          "ENABLE-FACEBOOK": {
+            "name": "Enable Meta/Facebook",
+            "desc": "Include Meta Audience Network Adapter"
+          },
+          "ANDROID-FACEBOOK": {
+            "name": "Android Adapter",
+            "desc": "Include Meta Audience Network Adapter"
+          },
+          "IOS-FACEBOOK": {
+            "name": "IOS Adapter",
+            "desc": "Include Meta Audience Network Adapter"
+          },
+          "unity": {
+            "name": "unity",
+            "desc": "properties desc"
+          },
+          "ENABLE-UNITY": {
+            "name": "Enable Unity Ads",
+            "desc": "Include Unity Ads Adapter"
+          },
+          "ANDROID-UNITY": {
+            "name": "Android Adapter",
+            "desc": "Include Unity Ads Adapter"
+          },
+          "IOS-UNITY": {
+            "name": "IOS Adapter",
+            "desc": "Include Unity Ads Adapter"
+          },
+          "vungle-liftoff": {
+            "name": "vungle-liftoff",
+            "desc": "properties desc"
+          },
+          "ENABLE-VUNGLE": {
+            "name": "Enable Vungle Ads",
+            "desc": "Include Vungle Ads Adapter"
+          },
+          "ANDROID-VUNGLE": {
+            "name": "Android Adapter",
+            "desc": "Include Vungle Ads Adapter"
+          },
+          "IOS-VUNGLE": {
+            "name": "IOS Adapter",
+            "desc": "Include Vungle Ads Adapter"
+          },
+          "ironsource": {
+            "name": "IronSource",
+            "desc": "properties desc"
+          },
+          "ENABLE-IRONSOURCE": {
+            "name": "Enable IronSource Ads ",
+            "desc": "Include IronSource Ads Adapter"
+          },
+          "ANDROID-IRONSOURCE": {
+            "name": "Android Adapter",
+            "desc": "Include IronSource Ads Adapter"
+          },
+          "IOS-IRONSOURCE": {
+            "name": "IOS Adapter",
+            "desc": "Include IronSource Ads Adapter"
+          }
+        },
+        "aceCategories": {},
+        "conditions": {},
+        "actions": {},
+        "expressions": {}
+      }
+    }
+  }
+}
